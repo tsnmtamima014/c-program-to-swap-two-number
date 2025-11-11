@@ -1,0 +1,16 @@
+#include<stdio.h>
+void swap_using_temp(int a, int b) {
+    int temp;
+ printf("a = %d, b = %d\n", a, b);
+    temp = a;
+    a = b;
+    b = temp;
+  printf("a = %d, b = %d\n", a, b);
+}
+int main() {
+    int num1 = 10;
+    int num2 = 20;
+ printf("n");
+    swap_using_temp(num1, num2);
+    return 0;
+}
